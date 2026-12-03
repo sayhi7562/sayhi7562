@@ -33,4 +33,5 @@
 - GitHub: [sayhi7562](https://github.com/sayhi7562)
 - Linkedin: [sayhi7562](https://www.linkedin.com/in/sayhi7562)
 - Email: sayhi7562@gmail.com
+- Resume: [resume.sayhi7562.com](https://resume.sayhi7562.com/)
 
